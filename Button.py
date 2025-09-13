@@ -23,7 +23,7 @@ class Button:
   def check_for_input(self, position):
       return self.rect.collidepoint(position)
 
-  def change_for_input (self, position):
+  def change_colour (self, position):
       if self.rect.collidepoint(position):
         self.text = self.font.render(self.text_input, True, self.hoverCol)
       else:
